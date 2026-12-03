@@ -1,7 +1,21 @@
-# Horta Viva - Atividade Final DevOps
+﻿# Horta Viva - Site DevOps
 
-Site estatico (HTML/CSS) entregue por pipeline: Git/GitHub, Docker, Jenkins,
-SonarQube, Terraform e Cloudflare.
+Projeto da atividade final de DevOps (Fatec Lins), feito em dupla por Leo e Pedro.
 
-Integrantes: (preencher)
+## O que é
+Site estático com três páginas (inicio, sobre e contato), validado e publicado por uma pipeline.
 
+## Estrutura
+- site/: páginas HTML, CSS e imagens
+- package.json: dependências, incluindo o HTMLHint
+
+## Como validar o HTML
+    npm ci
+    npx htmlhint "site/**/*.html"
+
+## Fluxo de trabalho
+1. Criar uma branch para a alteração
+2. Fazer commits com mensagens claras
+3. Abrir um Pull Request
+4. O colega revisa e comenta
+5. Juntar ao main
