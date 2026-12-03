@@ -17,6 +17,7 @@
   },
   "homepage": "https://github.com/skilerfat/site-devops-final#readme",
   "devDependencies": {
-    "htmlhint": "^1.9.2"
+    "htmlhint": "^1.9.2",
+    "wrangler": "^4.170.0"
   }
 }
