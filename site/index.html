@@ -3,26 +3,157 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Horta Viva - Inicio</title>
+  <title>Horta Viva - Início</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <img src="img/logo.svg" alt="Logotipo da Horta Viva" width="64" height="64">
-    <h1>Horta Viva</h1>
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="Logotipo da Horta Viva" width="48" height="48">
+        <span class="marca-nome">Horta Viva</span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
   </header>
   <main>
-    <h2>Alimentos frescos da horta comunitaria</h2>
-    <p>Projeto social ficticio que ensina cultivo urbano e distribui alimentos para a vizinhanca.</p>
-    <p><a href="sobre.html">Conheca a nossa historia</a></p>
+    <section class="hero">
+      <p class="etiqueta">Projeto social &mdash; Lins/SP</p>
+      <h1>Alimentos frescos, cultivados pela comunidade</h1>
+      <p class="hero-descricao">A Horta Viva ensina cultivo urbano, aproxima vizinhos e reparte parte da colheita com quem mais precisa.</p>
+      <p class="botoes">
+        <a class="botao" href="sobre.html">Conheça a nossa história</a>
+        <a class="botao botao-claro" href="contato.html">Quero ajudar</a>
+      </p>
+    </section>
+
+    <ul class="lista-numeros" aria-label="A Horta Viva em números">
+      <li><strong>3</strong><span>hortas comunitárias</span></li>
+      <li><strong>120</strong><span>famílias atendidas</span></li>
+      <li><strong>40</strong><span>voluntários ativos</span></li>
+      <li><strong>15</strong><span>variedades cultivadas</span></li>
+    </ul>
+
+    <section class="secao">
+      <h2>O que fazemos</h2>
+      <p class="secao-intro">Três frentes de trabalho que se completam: plantar, ensinar e repartir.</p>
+      <div class="grade">
+        <article class="cartao">
+          <h3>Cultivo urbano</h3>
+          <p>Transformamos terrenos ociosos em canteiros produtivos, cuidados em mutirão pelos moradores do bairro.</p>
+        </article>
+        <article class="cartao">
+          <h3>Oficinas</h3>
+          <p>Aulas gratuitas de compostagem, plantio em vasos e controle natural de pragas, abertas a todas as idades.</p>
+        </article>
+        <article class="cartao">
+          <h3>Distribuição solidária</h3>
+          <p>Parte da colheita vai toda semana para famílias cadastradas, e o restante abastece a feira da comunidade.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao secao-destaque">
+      <h2>O que cultivamos</h2>
+      <p class="secao-intro">Hortaliças, temperos e ervas que crescem bem em espaços pequenos.</p>
+      <ul class="etiquetas">
+        <li>Alface</li>
+        <li>Couve</li>
+        <li>Rúcula</li>
+        <li>Tomate-cereja</li>
+        <li>Cenoura</li>
+        <li>Rabanete</li>
+        <li>Cebolinha</li>
+        <li>Salsinha</li>
+        <li>Manjericão</li>
+        <li>Hortelã</li>
+        <li>Pimenta</li>
+        <li>Cúrcuma</li>
+      </ul>
+    </section>
+
+    <section class="secao">
+      <h2>Como funciona</h2>
+      <p class="secao-intro">Do canteiro à mesa, em quatro passos simples.</p>
+      <ol class="passos">
+        <li>
+          <h3>Plantamos</h3>
+          <p>Preparamos a terra e semeamos em mutirões abertos aos voluntários.</p>
+        </li>
+        <li>
+          <h3>Cuidamos</h3>
+          <p>Escalas semanais de rega, adubação com composto e acompanhamento das mudas.</p>
+        </li>
+        <li>
+          <h3>Colhemos</h3>
+          <p>A colheita é feita no ponto certo, sempre com a participação de quem cuidou.</p>
+        </li>
+        <li>
+          <h3>Dividimos</h3>
+          <p>Uma parte vai para as famílias atendidas e outra para a feira de trocas.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="secao">
+      <h2>Agenda da semana</h2>
+      <p class="secao-intro">Todas as atividades são gratuitas. Basta chegar com roupa confortável.</p>
+      <div class="tabela-rolagem">
+        <table class="tabela">
+          <caption>Atividades abertas à comunidade</caption>
+          <thead>
+            <tr>
+              <th scope="col">Dia</th>
+              <th scope="col">Horário</th>
+              <th scope="col">Atividade</th>
+              <th scope="col">Local</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Quartas</td>
+              <td>18h</td>
+              <td>Oficina de compostagem</td>
+              <td>Horta Central</td>
+            </tr>
+            <tr>
+              <td>Sábados</td>
+              <td>8h</td>
+              <td>Mutirão de plantio</td>
+              <td>Horta Central</td>
+            </tr>
+            <tr>
+              <td>Sábados</td>
+              <td>14h</td>
+              <td>Distribuição de alimentos</td>
+              <td>Salão comunitário</td>
+            </tr>
+            <tr>
+              <td>1º domingo do mês</td>
+              <td>9h</td>
+              <td>Feira de trocas de mudas</td>
+              <td>Praça do bairro</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="chamada">
+      <h2>Venha plantar com a gente</h2>
+      <p>Cada par de mãos faz a horta crescer mais rápido. Não é preciso ter experiência.</p>
+      <p><a class="botao" href="contato.html">Falar com a equipe</a></p>
+    </section>
   </main>
-  <footer>
-    <p>Projeto de laboratorio - Atividade DevOps, Fatec Lins.</p>
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <p><strong>Horta Viva</strong> &mdash; projeto social fictício de hortas comunitárias.</p>
+      <p>Projeto de laboratório &mdash; Atividade DevOps, Fatec Lins.</p>
+    </div>
   </footer>
 </body>
 </html>

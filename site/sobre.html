@@ -7,22 +7,101 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <img src="img/logo.svg" alt="Logotipo da Horta Viva" width="64" height="64">
-    <h1>Horta Viva</h1>
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="Logotipo da Horta Viva" width="48" height="48">
+        <span class="marca-nome">Horta Viva</span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html" aria-current="page">Sobre</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </div>
   </header>
   <main>
-    <h2>Sobre o projeto</h2>
-    <p>A Horta Viva nasceu para aproximar a comunidade da producao de alimentos.</p>
-    <p><a href="index.html">Voltar para o inicio</a></p>
+    <section class="cabecalho-pagina">
+      <h1>Sobre a Horta Viva</h1>
+      <p>A Horta Viva nasceu para aproximar a comunidade da produção de alimentos e provar que dá para plantar bem mesmo no meio da cidade.</p>
+    </section>
+
+    <section class="secao">
+      <h2>Nossa história</h2>
+      <p class="secao-intro">Um projeto que começou pequeno e foi crescendo com a ajuda dos vizinhos.</p>
+      <ol class="linha-tempo">
+        <li><strong>2022.</strong> Um grupo de moradores limpa um terreno abandonado e abre os primeiros canteiros.</li>
+        <li><strong>2023.</strong> Começam as oficinas de compostagem e plantio em vasos, com apoio de escolas do bairro.</li>
+        <li><strong>2024.</strong> Surge a segunda horta e a feira de trocas de mudas passa a acontecer todo mês.</li>
+        <li><strong>2025.</strong> A distribuição semanal de alimentos chega às primeiras cem famílias.</li>
+        <li><strong>2026.</strong> Com três hortas em funcionamento, o projeto passa a contar com uma equipe fixa de voluntários.</li>
+      </ol>
+    </section>
+
+    <section class="secao">
+      <h2>Missão, visão e valores</h2>
+      <div class="grade">
+        <article class="cartao">
+          <h3>Missão</h3>
+          <p>Levar alimento fresco e conhecimento sobre cultivo para o maior número possível de famílias.</p>
+        </article>
+        <article class="cartao">
+          <h3>Visão</h3>
+          <p>Ser referência em agricultura urbana comunitária, com uma horta ao alcance de cada bairro.</p>
+        </article>
+        <article class="cartao">
+          <h3>Valores</h3>
+          <p>Cooperação, respeito à terra, alimentação saudável e acesso igual para todos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao secao-destaque">
+      <h2>Quem faz a Horta Viva</h2>
+      <p class="secao-intro">Uma equipe formada por voluntários, cada um com um papel.</p>
+      <div class="grade">
+        <article class="cartao">
+          <h3>Coordenação</h3>
+          <p>Organiza as escalas, recebe novos voluntários e cuida da relação com o bairro.</p>
+        </article>
+        <article class="cartao">
+          <h3>Agronomia</h3>
+          <p>Planeja o que plantar em cada estação e orienta o uso de adubo orgânico.</p>
+        </article>
+        <article class="cartao">
+          <h3>Educação</h3>
+          <p>Prepara e conduz as oficinas para crianças, jovens e adultos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao perguntas">
+      <h2>Perguntas frequentes</h2>
+      <details>
+        <summary>Preciso ter experiência para ser voluntário?</summary>
+        <p>Não. Quem chega pela primeira vez acompanha um voluntário mais antigo e aprende fazendo.</p>
+      </details>
+      <details>
+        <summary>Como as famílias recebem os alimentos?</summary>
+        <p>As famílias se cadastram com a coordenação e retiram a cesta semanal no salão comunitário.</p>
+      </details>
+      <details>
+        <summary>Posso doar mudas, sementes ou ferramentas?</summary>
+        <p>Pode, e agradecemos muito. Combine a entrega pela página de contato.</p>
+      </details>
+      <details>
+        <summary>A Horta Viva existe de verdade?</summary>
+        <p>Não. Este é um projeto fictício criado para a atividade final de DevOps da Fatec Lins.</p>
+      </details>
+    </section>
+
+    <p><a href="index.html">Voltar para o início</a></p>
   </main>
-  <footer>
-    <p>Projeto de laboratorio - Atividade DevOps, Fatec Lins.</p>
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <p><strong>Horta Viva</strong> &mdash; projeto social fictício de hortas comunitárias.</p>
+      <p>Projeto de laboratório &mdash; Atividade DevOps, Fatec Lins.</p>
+    </div>
   </footer>
 </body>
 </html>

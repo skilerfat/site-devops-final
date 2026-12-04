@@ -7,22 +7,87 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <img src="img/logo.svg" alt="Logotipo da Horta Viva" width="64" height="64">
-    <h1>Horta Viva</h1>
-    <nav>
-      <a href="index.html">Inicio</a>
-      <a href="sobre.html">Sobre</a>
-      <a href="contato.html">Contato</a>
-    </nav>
+  <header class="topo">
+    <div class="topo-conteudo">
+      <a class="marca" href="index.html">
+        <img src="img/logo.svg" alt="Logotipo da Horta Viva" width="48" height="48">
+        <span class="marca-nome">Horta Viva</span>
+      </a>
+      <nav class="menu" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html" aria-current="page">Contato</a>
+      </nav>
+    </div>
   </header>
   <main>
-    <h2>Fale com a gente</h2>
-    <p>Quer ajudar na horta? Escreva para contato@hortaviva.example.</p>
-    <p><a href="index.html">Voltar para o inicio</a></p>
+    <section class="cabecalho-pagina">
+      <h1>Fale com a gente</h1>
+      <p>Quer ajudar na horta, tirar uma dúvida ou combinar uma visita? Escreva para contato@hortaviva.example ou use o formulário.</p>
+    </section>
+
+    <div class="duas-colunas">
+      <section class="painel">
+        <h2>Como nos encontrar</h2>
+        <dl>
+          <dt>E-mail</dt>
+          <dd>contato@hortaviva.example</dd>
+          <dt>Telefone</dt>
+          <dd>(14) 90000-0000 (número fictício)</dd>
+          <dt>Endereço</dt>
+          <dd>Rua das Hortaliças, 123 &mdash; Lins/SP (endereço fictício)</dd>
+          <dt>Horário de atendimento</dt>
+          <dd>Segunda a sábado, das 8h às 17h</dd>
+        </dl>
+      </section>
+
+      <section class="painel">
+        <h2>Envie uma mensagem</h2>
+        <form method="get">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto">
+              <option value="voluntariado">Quero ser voluntário</option>
+              <option value="doacao">Quero fazer uma doação</option>
+              <option value="oficina">Quero participar de uma oficina</option>
+              <option value="outro">Outro assunto</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+          </div>
+          <button class="botao" type="submit">Enviar mensagem</button>
+          <p class="aviso">Formulário ilustrativo: nenhuma informação é guardada ou enviada.</p>
+        </form>
+      </section>
+    </div>
+
+    <section class="secao">
+      <h2>Como você pode ajudar</h2>
+      <ul class="lista-ajuda">
+        <li>Participando dos mutirões de plantio aos sábados.</li>
+        <li>Doando mudas, sementes, adubo ou ferramentas de jardinagem.</li>
+        <li>Ensinando algo em uma oficina, como poda, culinária ou reaproveitamento de sobras.</li>
+        <li>Divulgando a horta para amigos, vizinhos e escolas da região.</li>
+      </ul>
+    </section>
+
+    <p><a href="index.html">Voltar para o início</a></p>
   </main>
-  <footer>
-    <p>Projeto de laboratorio - Atividade DevOps, Fatec Lins.</p>
+  <footer class="rodape">
+    <div class="rodape-conteudo">
+      <p><strong>Horta Viva</strong> &mdash; projeto social fictício de hortas comunitárias.</p>
+      <p>Projeto de laboratório &mdash; Atividade DevOps, Fatec Lins.</p>
+    </div>
   </footer>
 </body>
 </html>
